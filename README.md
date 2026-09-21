@@ -12,21 +12,21 @@
 ### 广告核心版（推荐，549 KB）
 
 ```
-https://raw.githubusercontent.com/OWNER/gkd-sub/main/gkd_mini.json5
+https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_mini.json5
 ```
 
 ```
-https://cdn.jsdelivr.net/gh/OWNER/gkd-sub@main/gkd_mini.json5
+https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_mini.json5
 ```
 
 ### 全功能版（761 KB）
 
 ```
-https://raw.githubusercontent.com/OWNER/gkd-sub/main/gkd_lite.json5
+https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_lite.json5
 ```
 
 ```
-https://cdn.jsdelivr.net/gh/OWNER/gkd-sub@main/gkd_lite.json5
+https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_lite.json5
 ```
 
 > 国内直连优先用 `cdn.jsdelivr.net` 那条；`raw.githubusercontent.com` 需要网络环境支持。
