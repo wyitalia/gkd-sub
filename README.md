@@ -9,7 +9,7 @@
 
 把下面任意一条链接粘贴到 **GKD → 订阅 → `+`** 即可。
 
-### 广告核心版（推荐，702 KB）
+### 广告核心版（推荐，551 KB）
 
 ```
 https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_mini.json5
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_mini.json5
 https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_mini.json5
 ```
 
-### 全功能版（1000 KB）
+### 全功能版（789 KB）
 
 ```
 https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_lite.json5
@@ -38,11 +38,15 @@ https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_lite.json5
 
 | 文件 | 大小 | App 数 | 规则数 | 内容 |
 |---|---|---|---|---|
-| `gkd_mini.json5` | 702 KB | 128 | 6729 | 只保留**广告**类规则 |
-| `gkd_lite.json5` | 1000 KB | 152 | 12980 | 全功能，含自动化与各类提示处理 |
+| `gkd_mini.json5` | 551 KB | 120 | 4207 | 只保留**广告**类规则 |
+| `gkd_lite.json5` | 789 KB | 166 | 7947 | 全功能，含自动化与各类提示处理 |
 
-> 2026-11-27 更新：合并源从 5 个扩到 7 个，新增 Lin-arm（AIsouler 活跃接棒版）
-> 与 Mrlc，并刷新甘霖 / 奥怪 / 梦念逍遥的最新规则。规则版本 v2。
+> **2026-11-27 v3**：App 名单改为**按手机实际安装应用精确匹配**（通过小米互联服务
+> 镜像逐屏 OCR 识别 + 用户补充的英文应用），不再用 TOP200 热门应用填充。
+> 166 个真实 App，砍掉所有未安装应用的规则，规则数从 12980 → 7947。
+>
+> v2 更新：合并源从 5 个扩到 7 个，新增 Lin-arm（AIsouler 活跃接棒版）
+> 与 Mrlc，并刷新甘霖 / 奥怪 / 梦念逍遥的最新规则。
 
 **mini 保留的类别**：开屏广告 / 全屏广告 / 局部广告 / 分段广告（朋友圈、信息流）/ 综合广告
 
