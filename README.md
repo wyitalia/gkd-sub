@@ -9,7 +9,7 @@
 
 把下面任意一条链接粘贴到 **GKD → 订阅 → `+`** 即可。
 
-### 广告核心版（推荐，549 KB）
+### 广告核心版（推荐，702 KB）
 
 ```
 https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_mini.json5
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_mini.json5
 https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_mini.json5
 ```
 
-### 全功能版（761 KB）
+### 全功能版（1000 KB）
 
 ```
 https://raw.githubusercontent.com/wyitalia/gkd-sub/main/gkd_lite.json5
@@ -38,8 +38,11 @@ https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_lite.json5
 
 | 文件 | 大小 | App 数 | 规则数 | 内容 |
 |---|---|---|---|---|
-| `gkd_mini.json5` | 549 KB | 125 | 6157 | 只保留**广告**类规则 |
-| `gkd_lite.json5` | 761 KB | 148 | 11998 | 全功能，含自动化与各类提示处理 |
+| `gkd_mini.json5` | 702 KB | 128 | 6729 | 只保留**广告**类规则 |
+| `gkd_lite.json5` | 1000 KB | 152 | 12980 | 全功能，含自动化与各类提示处理 |
+
+> 2026-11-27 更新：合并源从 5 个扩到 7 个，新增 Lin-arm（AIsouler 活跃接棒版）
+> 与 Mrlc，并刷新甘霖 / 奥怪 / 梦念逍遥的最新规则。规则版本 v2。
 
 **mini 保留的类别**：开屏广告 / 全屏广告 / 局部广告 / 分段广告（朋友圈、信息流）/ 综合广告
 
@@ -59,13 +62,15 @@ https://cdn.jsdelivr.net/gh/wyitalia/gkd-sub@main/gkd_lite.json5
 | 甘霖的GKD订阅 | ganlinte | https://github.com/ganlinte/GKD-subscription |
 | 奥怪的GKD订阅 | aoguai | https://github.com/aoguai/subscription |
 | 梦念逍遥のGKD订阅 | 梦念逍遥 | https://github.com/MengNianxiaoyao/gkd-subscription |
+| id667的GKD订阅（AIsouler 接棒版） | 👻 / Lin-arm | https://github.com/Lin-arm/GKD_subscription |
+| Mrlc的战神 | 战神 / mrlctate | https://github.com/mrlctate/gkd-mrlc |
 
 订阅收录名单参考：[Adpro-Team/GKD_THS_List](https://github.com/Adpro-Team/GKD_THS_List)
 
 ### 合并与裁剪做了什么
 
-1. **多源合并**：5 个订阅按 App 归并，规则按 `matches`/`activityIds` 指纹去重
-   （原始 82254 条 → 去重后 24335 条，去掉 70.4% 重复）
+1. **多源合并**：7 个订阅按 App 归并，规则按 `matches`/`activityIds` 指纹去重
+   （原始约 10 万条 → 去重后 26708 条）
 2. **按 App 裁剪**：只保留目标 App（个人已装应用 + 热门应用）
 3. **剔调试字段**：删除 `snapshotUrls` / `excludeSnapshotUrls` / `exampleUrls` / `desc`
    （这些是给规则作者调试用的快照链接，占原体积 28%，不影响规则行为）
